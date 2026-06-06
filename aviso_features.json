@@ -1,0 +1,162 @@
+[
+    {
+        "Layer 1": "About GitHub",
+        "Layer 2": "Cloud-based platform for code collaboration",
+        "Layer 3": "Store, share, and work together with others to write code"
+    },
+    {
+        "Layer 1": "About GitHub",
+        "Layer 2": "Repository features",
+        "Layer 3": "Showcase or share your work"
+    },
+    {
+        "Layer 1": "About GitHub",
+        "Layer 2": "Repository features",
+        "Layer 3": "Track and manage changes to your code over time"
+    },
+    {
+        "Layer 1": "About GitHub",
+        "Layer 2": "Repository features",
+        "Layer 3": "Allow others to review your code and make suggestions"
+    },
+    {
+        "Layer 1": "About GitHub",
+        "Layer 2": "Repository features",
+        "Layer 3": "Collaborate on a shared project without impacting others' work before integration"
+    },
+    {
+        "Layer 1": "About GitHub",
+        "Layer 2": "Underlying technology",
+        "Layer 3": "Built upon Git for collaborative working"
+    },
+    {
+        "Layer 1": "About Git",
+        "Layer 2": "Version control system",
+        "Layer 3": "Intelligently tracks changes in files"
+    },
+    {
+        "Layer 1": "About Git",
+        "Layer 2": "Version control system",
+        "Layer 3": "Useful for multiple people making changes to the same files simultaneously"
+    },
+    {
+        "Layer 1": "About Git",
+        "Layer 2": "Git-based workflow",
+        "Layer 3": "Create a branch off the main copy of files"
+    },
+    {
+        "Layer 1": "About Git",
+        "Layer 2": "Git-based workflow",
+        "Layer 3": "Make edits independently and safely on your personal branch"
+    },
+    {
+        "Layer 1": "About Git",
+        "Layer 2": "Git-based workflow",
+        "Layer 3": "Intelligently merge specific changes back into the main copy of files"
+    },
+    {
+        "Layer 1": "About Git",
+        "Layer 2": "Git-based workflow",
+        "Layer 3": "Keep track of changes to ensure everyone works on the most up-to-date version"
+    },
+    {
+        "Layer 1": "How Git and GitHub work together",
+        "Layer 2": "File storage and tracking",
+        "Layer 3": "Upload files to a 'Git repository' on GitHub"
+    },
+    {
+        "Layer 1": "How Git and GitHub work together",
+        "Layer 2": "File storage and tracking",
+        "Layer 3": "Git automatically tracks and manages changes ('commits') in GitHub"
+    },
+    {
+        "Layer 1": "How Git and GitHub work together",
+        "Layer 2": "Direct GitHub actions (in browser)",
+        "Layer 3": "Create a Git repository"
+    },
+    {
+        "Layer 1": "How Git and GitHub work together",
+        "Layer 2": "Direct GitHub actions (in browser)",
+        "Layer 3": "Create branches"
+    },
+    {
+        "Layer 1": "How Git and GitHub work together",
+        "Layer 2": "Direct GitHub actions (in browser)",
+        "Layer 3": "Upload and edit files"
+    },
+    {
+        "Layer 1": "How Git and GitHub work together",
+        "Layer 2": "Local development and syncing",
+        "Layer 3": "Work on files locally (on your own computer)"
+    },
+    {
+        "Layer 1": "How Git and GitHub work together",
+        "Layer 2": "Local development and syncing",
+        "Layer 3": "Continually sync local changes and Git data with the central 'remote' repository on GitHub"
+    },
+    {
+        "Layer 1": "How Git and GitHub work together",
+        "Layer 2": "Local development and syncing",
+        "Layer 3": "Use tools like GitHub Desktop for syncing"
+    },
+    {
+        "Layer 1": "How Git and GitHub work together",
+        "Layer 2": "Collaborative workflow (multiple users)",
+        "Layer 3": "Pull all the latest changes made by collaborators from the remote repository"
+    },
+    {
+        "Layer 1": "How Git and GitHub work together",
+        "Layer 2": "Collaborative workflow (multiple users)",
+        "Layer 3": "Push your own changes to the same remote repository"
+    },
+    {
+        "Layer 1": "How Git and GitHub work together",
+        "Layer 2": "Collaborative workflow (multiple users)",
+        "Layer 3": "Git intelligently merges the flow of changes"
+    },
+    {
+        "Layer 1": "How Git and GitHub work together",
+        "Layer 2": "Collaborative workflow (multiple users)",
+        "Layer 3": "GitHub helps manage the flow through features such as 'pull requests'"
+    },
+    {
+        "Layer 1": "Getting Started",
+        "Layer 2": "Recommended learning path",
+        "Layer 3": "Work through articles in the 'Start your journey' category"
+    },
+    {
+        "Layer 1": "Getting Started",
+        "Layer 2": "Recommended learning path",
+        "Layer 3": "Focus on tasks completable directly in your browser on GitHub"
+    },
+    {
+        "Layer 1": "Getting Started",
+        "Layer 2": "Key initial tasks",
+        "Layer 3": "Create an account on GitHub"
+    },
+    {
+        "Layer 1": "Getting Started",
+        "Layer 2": "Key initial tasks",
+        "Layer 3": "Learn the 'GitHub Flow' and principles of collaborative working (branches, commits, pull requests, merges)"
+    },
+    {
+        "Layer 1": "Getting Started",
+        "Layer 2": "Key initial tasks",
+        "Layer 3": "Personalise your profile to share interests and skills"
+    },
+    {
+        "Layer 1": "Getting Started",
+        "Layer 2": "Key initial tasks",
+        "Layer 3": "Explore GitHub to find inspiration for projects and connect with others"
+    },
+    {
+        "Layer 1": "Getting Started",
+        "Layer 2": "Key initial tasks",
+        "Layer 3": "Download interesting code for your own use"
+    },
+    {
+        "Layer 1": "Getting Started",
+        "Layer 2": "Key initial tasks",
+        "Layer 3": "Upload something you're working on to a GitHub repository"
+    }
+]
